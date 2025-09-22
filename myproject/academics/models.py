@@ -62,12 +62,7 @@ class ClassAssigning(models.Model):
         def sound(self):
             return "some sound"
 
-    class Dog(Animal):
-        def sound(self):
-            return "woof"
-
-    print(Dog().sound())
-
+   
 
 
 
